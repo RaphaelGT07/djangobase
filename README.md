@@ -1,0 +1,2 @@
+# djangobase
+primeiro projeto django
